@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-01T16:39:30.872471+00:00",
+  "updated": "2026-12-01T22:46:34.141145+00:00",
   "items": [
+    {
+      "title": "Las Brisas in Laguna Beach to reopen under new ownership",
+      "url": "https://www.ocregister.com/2026/12/01/las-brisas-in-laguna-beach-to-reopen-under-new-ownership/",
+      "image": "https://www.ocregister.com/wp-content/uploads/2026/12/OCR-L-VIRUS-REOPEN-0524-07-MS.jpg?w=2000&h=1143",
+      "source": "Orange County Register",
+      "category": "Beyond Vegas",
+      "blurb": "An Arizona-based company purchased the restaurant perched over the Pacific.",
+      "date": "2026-12-01",
+      "sourceId": "C0BLJKA4YQP-1796148772.664409"
+    },
+    {
+      "title": "Chef Jeff Weiss confirms two new Arts District spots coming",
+      "url": "https://neon.reviewjournal.com/dining-out/leading-las-vegas-chef-plans-2-new-restaurants-downtown-3347066/",
+      "image": "https://neon.reviewjournal.com/wp-content/uploads/2026/12/22351881_web1_Valencian-Gold_Chef-Jeff-Weiss.jpg",
+      "source": "Neon",
+      "category": "News",
+      "blurb": "Valencian Gold has been closed since 2022 in southwest Vegas. Kael’s Tavern is a new neighborhood concept.",
+      "date": "2026-12-01",
+      "sourceId": "C0BLJKA4YQP-1796156076.312719"
+    },
     {
       "title": "Las Vegas Mexican restaurant closing after 31 years.",
       "url": "https://neon.reviewjournal.com/dining-out/one-of-las-vegas-oldest-restaurants-closing-after-31-years-3346963/",
@@ -2980,26 +3000,6 @@
       "blurb": "",
       "date": "2026-08-01",
       "sourceId": "C0BLJKA4YQP-1785616410.170969"
-    },
-    {
-      "title": "Saintwood Bagels & Burgers Opening Fall 2026",
-      "url": "https://www.instagram.com/p/DbUaDzrFESV/",
-      "image": "https://raw.githubusercontent.com/ashwatkins44/etr-newsfeed/main/images/saintwood.jpg",
-      "source": "Instagram",
-      "category": "Openings",
-      "blurb": "",
-      "date": "2026-08-01",
-      "sourceId": "C0BLJKA4YQP-1785615503.448939"
-    },
-    {
-      "title": "The In Limbo Burgers Residency @ Petite Boheme is Ending",
-      "url": "https://www.instagram.com/p/DbenOVQhVot/",
-      "image": "https://raw.githubusercontent.com/ashwatkins44/etr-newsfeed/main/images/in-limbo.jpg",
-      "source": "Instagram",
-      "category": "Closings",
-      "blurb": "",
-      "date": "2026-08-01",
-      "sourceId": "C0BLJKA4YQP-1785615226.633489"
     }
   ]
 }
