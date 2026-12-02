@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-02T16:53:04.437372+00:00",
+  "updated": "2026-12-02T22:04:32.677515+00:00",
   "items": [
+    {
+      "title": "CAVA opens first Las Vegas restaurant in northwest valley",
+      "url": "https://news3lv.com/news/local/cava-opens-first-las-vegas-restaurant-in-northwest-valley",
+      "image": "https://news3lv.com/resources/media2/16x9/1920/1320/0x100/90/4bb22576-1ac2-4996-a24c-201ed83a1b54-2dbffac885ea42d49af10fd90f371f93.jfif",
+      "source": "KSNV",
+      "category": "News",
+      "blurb": "CAVA has made its first move into Nevada, opening a new Las Vegas restaurant Tuesday as the Mediterranean fast-casual chain continues its national expansion.WASHINGTON (December 2, 2026) &mdash; CA...",
+      "date": "2026-12-02",
+      "sourceId": "C0BLJKA4YQP-1796247343.043579"
+    },
+    {
+      "title": "SkinnyFATS announces closure of last Las Vegas location",
+      "url": "https://www.fox5vegas.com/2026/12/02/skinnyfats-announces-closure-last-las-vegas-location/",
+      "image": "https://gray-kvvu-prod.gtv-cdn.com/resizer/v2/F7TBLIQ6Q5HK5C3QX36W6B2ZOA.jpg?auth=836b79ee4600b74a96bea5059de99359f77c931b24ca1358d9bf2a2ed443a700&width=1200&height=600&smart=true",
+      "source": "https://www.fox5vegas.com",
+      "category": "News",
+      "blurb": "The restaurant near Durango and Warm Springs thanked the community for 13 years of support.",
+      "date": "2026-12-02",
+      "sourceId": "C0BLJKA4YQP-1796248027.810059"
+    },
     {
       "title": "www.foodandwine.com",
       "url": "https://www.foodandwine.com/close-out-bar-tab-or-transfer-to-table-11881515",
@@ -2980,26 +3000,6 @@
       "blurb": "",
       "date": "2026-08-02",
       "sourceId": "C0BLJKA4YQP-1785709140.740629"
-    },
-    {
-      "title": "Yukon Pizza Hosting Ladies Night on 8/9",
-      "url": "https://www.instagram.com/p/DbhE1EQNJrL/",
-      "image": "https://raw.githubusercontent.com/ashwatkins44/etr-newsfeed/main/images/yukon-pizza.jpg",
-      "source": "Instagram",
-      "category": "Events",
-      "blurb": "",
-      "date": "2026-08-01",
-      "sourceId": "C0BLJKA4YQP-1785648897.649649"
-    },
-    {
-      "title": "Hola Habibi Closing in the Arts District",
-      "url": "https://www.instagram.com/p/DbejFRKplga/",
-      "image": "https://raw.githubusercontent.com/ashwatkins44/etr-newsfeed/main/images/hola-habibi.jpg",
-      "source": "Instagram",
-      "category": "Closings",
-      "blurb": "",
-      "date": "2026-08-01",
-      "sourceId": "C0BLJKA4YQP-1785626299.376289"
     }
   ]
 }
