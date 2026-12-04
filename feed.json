@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-04T10:42:23.254388+00:00",
+  "updated": "2026-12-04T20:38:02.759712+00:00",
   "items": [
+    {
+      "title": "www.8newsnow.com",
+      "url": "https://www.8newsnow.com/news/las-vegas-now/kase-sake-sushi-reveals-holiday-menu-and-details-on-upcoming-bluefin-tuna-cutting/",
+      "image": "",
+      "source": "8newsnow.com",
+      "category": "News",
+      "blurb": "",
+      "date": "2026-12-04",
+      "sourceId": "C0BLJKA4YQP-1796412779.208579"
+    },
+    {
+      "title": "3 new Orange County restaurants to put on your radar",
+      "url": "https://www.ocregister.com/2026/12/04/3-new-orange-county-restaurants-to-put-on-your-radar/",
+      "image": "https://www.ocregister.com/wp-content/uploads/2026/12/OCR-L-3RESTOS-1207-01.jpg?w=2000&h=1333",
+      "source": "Orange County Register",
+      "category": "Beyond Vegas",
+      "blurb": "A dedicated pie shop comes to Newport Beach, Italian chain set to open in Mission Viejo and more.",
+      "date": "2026-12-04",
+      "sourceId": "C0BLJKA4YQP-1796415401.756489"
+    },
     {
       "title": "The art of Korean barbecue meets effortless luxury at Cote Vegas",
       "url": "https://lasvegasweekly.com/dining/2026/dec/03/the-art-of-korean-barbecue-meets-effortless-luxury/",
@@ -2980,26 +3000,6 @@
       "blurb": "",
       "date": "2026-08-05",
       "sourceId": "C0BLJKA4YQP-1785953972.228079"
-    },
-    {
-      "title": "Able Baker Brewing's New Bomb Shelter",
-      "url": "https://lasvegasweekly.com/dining/2026/jul/30/able-baker-brewings-new-bomb-shelter/",
-      "image": "https://media.lasvegasweekly.com/img/photos/2026/07/29/20260715_lvw_ABLE_BAKER_BOMB_SHELTER_selects_WV_010.jpg",
-      "source": "Las Vegas Weekly",
-      "category": "News",
-      "blurb": "",
-      "date": "2026-08-05",
-      "sourceId": "C0BLJKA4YQP-1785953951.621749"
-    },
-    {
-      "title": "Salad chain closes its remaining stores, including 7 in Las Vegas area",
-      "url": "https://neon.reviewjournal.com/dining-out/salad-chain-closes-its-remaining-stores-including-7-in-las-vegas-area-3339987/",
-      "image": "https://neon.reviewjournal.com/wp-content/uploads/2026/08/21941472_web1_saladandgoLV.jpg",
-      "source": "Las Vegas Review-Journal",
-      "category": "Closings",
-      "blurb": "The closings follow a Chapter 11 bankruptcy filing in early August 2026; the chain was known for drive-thru made-to-order salads.",
-      "date": "2026-08-05",
-      "sourceId": "C0BLJKA4YQP-1785932895.465479"
     }
   ]
 }
