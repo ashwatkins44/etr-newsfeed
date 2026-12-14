@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-14T14:55:18.379699+00:00",
+  "updated": "2026-12-14T21:03:44.119062+00:00",
   "items": [
+    {
+      "title": "Las Vegas pizzeria, one of the best in the U.S., closing suddenly",
+      "url": "https://neon.reviewjournal.com/dining-out/las-vegas-pizzeria-one-of-the-best-in-the-u-s-closing-suddenly-3348076/",
+      "image": "https://neon.reviewjournal.com/wp-content/uploads/2026/12/22399246_web1_Double-Zero_Pepperoni-Pie_Credit_-Eugene-Dela-Cruzy.jpg",
+      "source": "Neon",
+      "category": "News",
+      "blurb": "The pizzeria is known for cultivating the art and craft of pizza making in pursuit of neo-Neapolitan and New York-style pies.",
+      "date": "2026-12-14",
+      "sourceId": "C0BLJKA4YQP-1797277202.076209"
+    },
+    {
+      "title": "ktla.com",
+      "url": "https://ktla.com/news/california/portos-pastries-black-market-resellers/",
+      "image": "",
+      "source": "ktla.com",
+      "category": "Beyond Vegas",
+      "blurb": "",
+      "date": "2026-12-14",
+      "sourceId": "C0BLJKA4YQP-1797279695.580479"
+    },
     {
       "title": "Beloved Mexican eatery expands to another Station Casinos property",
       "url": "https://neon.reviewjournal.com/dining-out/beloved-mexican-eatery-expands-to-another-station-casinos-property-3347892/",
@@ -2980,26 +3000,6 @@
       "blurb": "",
       "date": "2026-08-08",
       "sourceId": "C0BLJKA4YQP-1786219730.074399"
-    },
-    {
-      "title": "Yukon Pizza Debuts a New Burger - The Classic",
-      "url": "https://www.instagram.com/p/Dbyc6nwGg74/",
-      "image": "https://raw.githubusercontent.com/ashwatkins44/etr-newsfeed/main/images/yukon-pizza-debuts-a-new-burger.jpg",
-      "source": "Instagram",
-      "category": "News",
-      "blurb": "",
-      "date": "2026-08-08",
-      "sourceId": "C0BLJKA4YQP-1786219824.827299"
-    },
-    {
-      "title": "Garagiste Wine Room Hosting a South American Wine Tasting on Saturday 8/15 from 2-3p & $45 per person",
-      "url": "https://www.instagram.com/p/Dbta7c_TwfQ/",
-      "image": "https://raw.githubusercontent.com/ashwatkins44/etr-newsfeed/main/images/garagiste-wine-room-hosting-a-south.jpg",
-      "source": "Instagram",
-      "category": "Events",
-      "blurb": "",
-      "date": "2026-08-08",
-      "sourceId": "C0BLJKA4YQP-1786220099.172279"
     }
   ]
 }
