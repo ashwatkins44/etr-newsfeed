@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-15T19:51:23.088958+00:00",
+  "updated": "2026-12-16T00:28:57.544828+00:00",
   "items": [
+    {
+      "title": "Henderson hot dog restaurant \"The Steamie Weenie\" to close after 11 years",
+      "url": "https://news3lv.com/news/local/henderson-hot-dog-restaurant-the-steamie-weenie-to-close-after-11-years",
+      "image": "https://news3lv.com/resources/media/8a295412-cce8-4f9e-956f-849190cc8e97-jumbo16x9_STEAMIEWEENIESMALLBUSINESS_0052_frame_245.jpeg",
+      "source": "KSNV",
+      "category": "News",
+      "blurb": "KSNV NBC Las Vegas covers news, sports, weather and traffic for the Las Vegas, Nevada area including Paradise, Spring Valley, Henderson, North Las Vegas, Indian Springs, Sloan, Searchlight, Laughli...",
+      "date": "2026-12-15",
+      "sourceId": "C0BLJKA4YQP-1797379795.895589"
+    },
     {
       "title": "Las Vegas pizzeria, one of the best in the U.S., closing suddenly",
       "url": "https://neon.reviewjournal.com/dining-out/las-vegas-pizzeria-one-of-the-best-in-the-u-s-closing-suddenly-3348076/",
@@ -2990,16 +3000,6 @@
       "blurb": "",
       "date": "2026-08-08",
       "sourceId": "C0BLJKA4YQP-1786219247.178059"
-    },
-    {
-      "title": "Basilico Ristorante Italiano is Doing Lunch Wed-Fri from 11a-2p",
-      "url": "https://www.instagram.com/p/DbrQ2nYgGd7/",
-      "image": "https://raw.githubusercontent.com/ashwatkins44/etr-newsfeed/main/images/basilico-ristorante-italiano-is-doing-lunch.jpg",
-      "source": "Instagram",
-      "category": "News",
-      "blurb": "",
-      "date": "2026-08-08",
-      "sourceId": "C0BLJKA4YQP-1786219730.074399"
     }
   ]
 }
