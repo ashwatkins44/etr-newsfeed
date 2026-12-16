@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-16T15:27:19.469505+00:00",
+  "updated": "2026-12-16T20:57:03.531687+00:00",
   "items": [
+    {
+      "title": "www.8newsnow.com",
+      "url": "https://www.8newsnow.com/news/las-vegas-now/holiday-sweet-treats-at-zeppola-cafe-at-grand-canal-shoppes/",
+      "image": "",
+      "source": "8newsnow.com",
+      "category": "News",
+      "blurb": "",
+      "date": "2026-12-16",
+      "sourceId": "C0BLJKA4YQP-1797452863.771809"
+    },
     {
       "title": "Henderson hot dog restaurant \"The Steamie Weenie\" to close after 11 years",
       "url": "https://news3lv.com/news/local/henderson-hot-dog-restaurant-the-steamie-weenie-to-close-after-11-years",
@@ -2990,16 +3000,6 @@
       "blurb": "",
       "date": "2026-08-08",
       "sourceId": "C0BLJKA4YQP-1786244886.858849"
-    },
-    {
-      "title": "Letty’s on Main - $10 Taco + Beer Every Wednesday",
-      "url": "https://www.instagram.com/reel/Dbq1WWdvYPe/",
-      "image": "https://raw.githubusercontent.com/ashwatkins44/etr-newsfeed/main/images/letty-s-on-main-10-taco.jpg",
-      "source": "Instagram",
-      "category": "News",
-      "blurb": "",
-      "date": "2026-08-08",
-      "sourceId": "C0BLJKA4YQP-1786219247.178059"
     }
   ]
 }
