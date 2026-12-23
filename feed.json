@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-23T18:53:46.612683+00:00",
+  "updated": "2026-12-23T21:17:18.361056+00:00",
   "items": [
+    {
+      "title": "Jing's new weekend brunch at Downtown Summerlin fuels the party animal inside us all",
+      "url": "https://lasvegasweekly.com/dining/2026/dec/23/jings-new-weekend-brunch-at-downtown-summerlin/",
+      "image": "https://media.lasvegasweekly.com/img/photos/2026/12/22/food_Jings_Tuna_Pizza_WV.jpg",
+      "source": "Las Vegas Weekly",
+      "category": "News",
+      "blurb": "From sushi to short rib hash, Jing at Downtown Summerlin brings high-energy vibes to weekend brunch.",
+      "date": "2026-12-23",
+      "sourceId": "C0BLJKA4YQP-1798058576.822529"
+    },
+    {
+      "title": "Mischief’s on the menu at new downtown Las Vegas bar",
+      "url": "https://neon.reviewjournal.com/dining-out/mischiefs-on-the-menu-at-new-downtown-las-vegas-bar-3348466/",
+      "image": "https://neon.reviewjournal.com/wp-content/uploads/2026/12/22367184_web1_ENABLER-OPENS-DEC11-26-007.jpg",
+      "source": "Neon",
+      "category": "News",
+      "blurb": "The new Enabler bar is the latest downtown Las Vegas creation of Chris “Tater” Gutierrez, who’s also a partner in Prowl and Stray Pirate.",
+      "date": "2026-12-23",
+      "sourceId": "C0BLJKA4YQP-1798059260.407359"
+    },
+    {
+      "title": "The top 10 restaurant openings and closings in Las Vegas for 2026",
+      "url": "https://neon.reviewjournal.com/dining-out/the-top-10-restaurant-openings-and-closings-in-las-vegas-for-2026-3348532/",
+      "image": "https://neon.reviewjournal.com/wp-content/uploads/2026/12/22391982_web1_resized_562263.webp",
+      "source": "Neon",
+      "category": "News",
+      "blurb": "Maroon from chef Kwame Onwuachi, an Afro-Caribbean steakhouse in the Sahara, leads the newcomers; Le Cirque, the legendary French restaurant in Bellagio, counts as the most notable closing.",
+      "date": "2026-12-23",
+      "sourceId": "C0BLJKA4YQP-1798059377.125059"
+    },
+    {
+      "title": "Penguin Cafe, one of Laguna Beach’s oldest restaurants now serves until 2:30 a.m.",
+      "url": "https://www.ocregister.com/2026/12/23/one-of-laguna-beachs-oldest-restaurants-now-serves-until-230-a-m/",
+      "image": "https://www.ocregister.com/wp-content/uploads/2026/12/OCR-L-PENGUINCAFE-1224-01.jpeg?w=2000&h=1500",
+      "source": "Orange County Register",
+      "category": "Beyond Vegas",
+      "blurb": "Co-owner Brandon Sarhad hopes to make it 24-hours in the near future.",
+      "date": "2026-12-23",
+      "sourceId": "C0BLJKA4YQP-1798059595.652769"
+    },
     {
       "title": "From waiter to owner: Longtime employee buys beloved east Las Vegas Mexican restaurant with brother",
       "url": "https://www.ktnv.com/neighborhoods/east-las-vegas/from-waiter-to-owner-longtime-employee-buys-beloved-east-las-vegas-mexican-restaurant-with-brother",
@@ -2960,46 +3000,6 @@
       "blurb": "",
       "date": "2026-08-14",
       "sourceId": "C0BLJKA4YQP-1786728267.662019"
-    },
-    {
-      "title": "Win Kee BBQ Announces Soft Opening on 8/17 for Chinatown Location",
-      "url": "https://www.instagram.com/p/DcB6Kprh5bV/",
-      "image": "https://raw.githubusercontent.com/ashwatkins44/etr-newsfeed/main/images/win-kee-bbq-announces-soft-opening.jpg",
-      "source": "Instagram",
-      "category": "Openings",
-      "blurb": "",
-      "date": "2026-08-14",
-      "sourceId": "C0BLJKA4YQP-1786734495.347229"
-    },
-    {
-      "title": "Mae Daly’s Steakhouse Happy Hour ft. $12 Burger & Fries from 5-7p Tuesday-Thursday",
-      "url": "https://www.instagram.com/p/Db85W5aD-kp/",
-      "image": "https://raw.githubusercontent.com/ashwatkins44/etr-newsfeed/main/images/mae-daly-s-steakhouse-happy-hour.jpg",
-      "source": "Instagram",
-      "category": "News",
-      "blurb": "",
-      "date": "2026-08-12",
-      "sourceId": "C0BLJKA4YQP-1786564058.298569"
-    },
-    {
-      "title": "New restaurant taking shape across from Las Vegas airport",
-      "url": "https://neon.reviewjournal.com/dining-out/new-restaurant-taking-shape-across-from-las-vegas-airport-3340395/",
-      "image": "https://neon.reviewjournal.com/wp-content/uploads/2026/08/21959415_web1_Significant-Other_Exterior-2.jpg",
-      "source": "Neon",
-      "category": "News",
-      "blurb": "The new spot, scheduled to debut in fall 2026, will serve breakfast, lunch and dinner.",
-      "date": "2026-08-12",
-      "sourceId": "C0BLJKA4YQP-1786565129.258209"
-    },
-    {
-      "title": "Cava confirms first Nevada location in Las Vegas",
-      "url": "https://neon.reviewjournal.com/dining-out/cava-confirms-first-nevada-location-in-las-vegas-3340419/",
-      "image": "https://neon.reviewjournal.com/wp-content/uploads/2026/08/21965790_web1_25-05-3209-44B-SSM_CAV-EVERGREEN-GREEK-SALAD.jpg",
-      "source": "Neon",
-      "category": "News",
-      "blurb": "Cava has confirmed the opening of its first Las Vegas location … at some point.",
-      "date": "2026-08-12",
-      "sourceId": "C0BLJKA4YQP-1786565261.792079"
     }
   ]
 }
